@@ -1,0 +1,479 @@
+
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="SSG Travel - Otkrijte svet uz nezaboravna putovanja i pažljivo odabrane turističke aranžmane.">
+    <title>SSG Travel | Putovanja bez granica</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="icon" type="image/svg+xml" href="download.svg">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    
+    <header class="header">
+        <nav class="navbar container">
+            <a href="#home" class="logo">
+                <i class="fa-solid fa-plane-departure"></i>
+                <span>SSG <strong>TRAVEL</strong></span>
+            </a>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home" class="nav-link active">Početna</a></li>
+                <li><a href="#destinations" class="nav-link">Destinacije</a></li>
+                <li><a href="#about" class="nav-link">O nama</a></li>
+                <li><a href="#services" class="nav-link">Usluge</a></li>
+                <li><a href="#contact" class="nav-link">Kontakt</a></li>
+            </ul>
+
+            <a href="#contact" class="nav-button">Rezerviši putovanje <i class="fa-solid fa-arrow-right"></i></a>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Otvori navigaciju" aria-expanded="false">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </nav>
+    </header>
+
+
+    
+    <section class="hero" id="home">
+        <div class="hero-overlay"></div>
+
+        <div class="container hero-content">
+            <span class="hero-tag">
+                <i class="fa-solid fa-earth-europe"></i>
+                SVET JE NA DLANU
+            </span>
+
+            <h1>Putovanja koja<br> <span>ostaju zauvek.</span></h1>
+
+            <p>
+                Otkrijte najlepše destinacije sveta uz SSG Travel.
+                Vaša sledeća avantura počinje upravo ovde.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#destinations" class="btn btn-primary">
+                    Istraži destinacije <i class="fa-solid fa-arrow-right"></i>
+                </a>
+                <a href="#about" class="btn btn-outline">Saznaj više</a>
+            </div>
+
+            <div class="hero-bottom">
+                <div class="hero-stat">
+                    <h3>50+</h3>
+                    <span>Destinacija</span>
+                </div>
+                <div class="hero-stat">
+                    <h3>5.000+</h3>
+                    <span>Zadovoljnih putnika</span>
+                </div>
+                <div class="hero-stat">
+                    <h3>10+</h3>
+                    <span>Godina iskustva</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="scroll-indicator">
+            <span>SKROLUJTE</span>
+            <i class="fa-solid fa-arrow-down"></i>
+        </div>
+    </section>
+
+
+  
+    <section class="destinations section-padding" id="destinations">
+        <div class="container">
+
+            <div class="section-heading">
+                <div>
+                    <span class="section-label">OTKRIJTE SVET</span>
+                    <h2>Popularne destinacije</h2>
+                </div>
+                <p>Od sunčanih plaža do evropskih metropola – pronađite savršeno mesto za svoje sledeće putovanje.</p>
+            </div>
+
+            <div class="destination-grid">
+
+                <article class="destination-card">
+                    <img src="https://images.unsplash.com/photo-1533105079780-92b9be482077?w=900" alt="Santorini, Grčka">
+                    <div class="destination-info">
+                        <span><i class="fa-solid fa-location-dot"></i> Grčka</span>
+                        <h3>Santorini</h3>
+                        <div class="card-bottom">
+                            <p>Od <strong>399€</strong> / osobi</p>
+                            <a href="#contact" aria-label="Rezerviši Santorini"><i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="destination-card">
+                    <img src="https://images.unsplash.com/photo-1516483638261-f4dbaf036963?w=900" alt="Cinque Terre, Italija">
+                    <div class="destination-info">
+                        <span><i class="fa-solid fa-location-dot"></i> Italija</span>
+                        <h3>Cinque Terre</h3>
+                        <div class="card-bottom">
+                            <p>Od <strong>459€</strong> / osobi</p>
+                            <a href="#contact" aria-label="Rezerviši Cinque Terre"><i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="destination-card">
+                    <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?w=900" alt="Dubai">
+                    <div class="destination-info">
+                        <span><i class="fa-solid fa-location-dot"></i> UAE</span>
+                        <h3>Dubai</h3>
+                        <div class="card-bottom">
+                            <p>Od <strong>699€</strong> / osobi</p>
+                            <a href="#contact" aria-label="Rezerviši Dubai"><i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="destination-card">
+                    <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=900" alt="Alpi">
+                    <div class="destination-info">
+                        <span><i class="fa-solid fa-location-dot"></i> Švajcarska</span>
+                        <h3>Švajcarski Alpi</h3>
+                        <div class="card-bottom">
+                            <p>Od <strong>549€</strong> / osobi</p>
+                            <a href="#contact" aria-label="Rezerviši Alpe"><i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+
+   
+    <section class="about section-padding" id="about">
+        <div class="container about-grid">
+
+            <div class="about-images">
+                <img class="about-main-image" src="https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?w=1000" alt="Prelepa destinacija za putovanje">
+                <div class="about-experience">
+                    <h3>10+</h3>
+                    <p>Godina stvaranja<br>nezaboravnih uspomena</p>
+                </div>
+            </div>
+
+            <div class="about-content">
+                <span class="section-label">UPOZNAJTE NAS</span>
+                <h2>Vi sanjajte o putovanju. Mi ćemo ga ostvariti.</h2>
+
+                <p>
+                    SSG Travel je turistička agencija posvećena stvaranju
+                    jedinstvenih iskustava i nezaboravnih putovanja.
+                </p>
+
+                <p>
+                    Naš cilj je da svakom putniku omogućimo jednostavno,
+                    sigurno i kvalitetno putovanje. Pažljivo biramo destinacije,
+                    smeštaj i aranžmane kako bismo ispunili vaša očekivanja.
+                </p>
+
+                <div class="about-features">
+                    <div><i class="fa-solid fa-circle-check"></i> Pažljivo odabrane destinacije</div>
+                    <div><i class="fa-solid fa-circle-check"></i> Profesionalna podrška</div>
+                    <div><i class="fa-solid fa-circle-check"></i> Aranžmani za svaki budžet</div>
+                </div>
+
+                <a href="#contact" class="btn btn-primary">Kontaktirajte nas <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="services section-padding" id="services">
+        <div class="container">
+
+            <div class="section-heading centered">
+                <span class="section-label">ZAŠTO SSG TRAVEL?</span>
+                <h2>Putovanje bez brige</h2>
+                <p>Brinemo o svakom detalju kako biste vi mogli da uživate u svakom trenutku.</p>
+            </div>
+
+            <div class="services-grid">
+
+                <div class="service-card">
+                    <div class="service-icon"><i class="fa-solid fa-plane"></i></div>
+                    <h3>Avionski prevoz</h3>
+                    <p>Organizujemo avionski prevoz do najpopularnijih svetskih destinacija.</p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon"><i class="fa-solid fa-hotel"></i></div>
+                    <h3>Udoban smeštaj</h3>
+                    <p>Od luksuznih hotela do pristupačnih apartmana, biramo ono što vam odgovara.</p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon"><i class="fa-solid fa-map-location-dot"></i></div>
+                    <h3>Organizovane ture</h3>
+                    <p>Otkrijte nove kulture i znamenitosti uz pažljivo planirane izlete.</p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon"><i class="fa-solid fa-headset"></i></div>
+                    <h3>Podrška 24/7</h3>
+                    <p>Naš tim vam je na raspolaganju tokom celog putovanja.</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <section class="cta">
+        <div class="container cta-content">
+            <span>VREME JE ZA NOVU AVANTURU</span>
+            <h2>Svet čeka na vas.</h2>
+            <p>Ne odlažite svoje snove. Započnite planiranje sledećeg putovanja danas.</p>
+            <a href="#contact" class="btn btn-light">Zakažite svoje putovanje <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+    </section>
+
+
+    <section class="contact section-padding" id="contact">
+        <div class="container">
+
+            <div class="section-heading centered">
+                <span class="section-label">STUPITE U KONTAKT</span>
+                <h2>Planirajmo vaše putovanje</h2>
+                <p>Popunite formular i pošaljite nam upit. Zajedno ćemo pronaći idealnu destinaciju.</p>
+            </div>
+
+            <div class="contact-grid">
+
+                <div class="contact-info">
+                    <h3>Tu smo za vas!</h3>
+                    <p>Imate pitanja ili želite da saznate više o našim aranžmanima? Kontaktirajte nas.</p>
+
+                    <div class="contact-item">
+                        <div class="contact-icon"><i class="fa-solid fa-location-dot"></i></div>
+                        <div>
+                            <h4>Adresa</h4>
+                            <p> Krs, Svrljig, Srbija</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon"><i class="fa-solid fa-phone"></i></div>
+                        <div>
+                            <h4>Telefon</h4>
+                            <p>+381 64 930 2904</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon"><i class="fa-solid fa-envelope"></i></div>
+                        <div>
+                            <h4>Email</h4>
+                            <p>sava.nikodijevic9@gmail.com</p>
+                        </div>
+                    </div>
+
+                    <div class="social-links">
+                        <a href="https://www.instagram.com/sava.nikodijevic/" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="https://www.facebook.com/sava.nikodijevic.3" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="https://www.tiktok.com/@savanikodiijevic" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+                    </div>
+                </div>
+
+
+                <form class="contact-form" id="contactForm">
+                    <h3>Pošaljite upit</h3>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="name">Ime i prezime</label>
+                            <input type="text" id="name" placeholder="Vaše ime" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email adresa</label>
+                            <input type="email" id="email" placeholder="vas@email.com" required>
+                        </div>
+                    </div>
+
+                   
+<div class="form-group">
+    <label for="destination">Željena destinacija</label>
+    <select id="destination" required>
+        <option value="">Izaberite destinaciju</option>
+
+        <optgroup label="Evropa">
+            <option>Pariz, Francuska</option>
+            <option>Rim, Italija</option>
+            <option>Venecija, Italija</option>
+            <option>Barselona, Španija</option>
+            <option>Madrid, Španija</option>
+            <option>London, Engleska</option>
+            <option>Amsterdam, Holandija</option>
+            <option>Prag, Češka</option>
+            <option>Beč, Austrija</option>
+            <option>Budimpešta, Mađarska</option>
+            <option>Atena, Grčka</option>
+            <option>Santorini, Grčka</option>
+            <option>Mykonos, Grčka</option>
+            <option>Lisabon, Portugal</option>
+            <option>Dubrovnik, Hrvatska</option>
+            <option>Monako</option>
+            <option>Švajcarski Alpi</option>
+            <option>Island</option>
+            <option>Norveški fjordovi</option>
+            <option>Amalfi obala, Italija</option>
+        </optgroup>
+
+        <optgroup label="Azija">
+            <option>Dubai, UAE</option>
+            <option>Istanbul, Turska</option>
+            <option>Tokio, Japan</option>
+            <option>Osaka, Japan</option>
+            <option>Seul, Južna Koreja</option>
+            <option>Bali, Indonezija</option>
+            <option>Bangkok, Tajland</option>
+            <option>Phuket, Tajland</option>
+            <option>Maldivi</option>
+            <option>Singapur</option>
+            <option>Hong Kong</option>
+            <option>Vijetnam</option>
+        </optgroup>
+
+        <optgroup label="Amerika">
+            <option>Njujork, SAD</option>
+            <option>Los Anđeles, SAD</option>
+            <option>Majami, SAD</option>
+            <option>Las Vegas, SAD</option>
+            <option>San Francisko, SAD</option>
+            <option>Havaji, SAD</option>
+            <option>Toronto, Kanada</option>
+            <option>Rio de Žaneiro, Brazil</option>
+            <option>Meksiko Siti, Meksiko</option>
+        </optgroup>
+
+        <optgroup label="Afrika">
+            <option>Kairo, Egipat</option>
+            <option>Hurgada, Egipat</option>
+            <option>Marakeš, Maroko</option>
+            <option>Zanzibar, Tanzanija</option>
+            <option>Kejptaun, Južna Afrika</option>
+        </optgroup>
+
+        <optgroup label="Ostale destinacije">
+            <option>Sidnej, Australija</option>
+            <option>Melburn, Australija</option>
+            <option>Fidži</option>
+            <option>Novi Zeland</option>
+        </optgroup>
+
+        <optgroup label="Destinacije u Srbiji">
+            <option>Zlatibor</option>
+            <option>Kopaonik</option>
+            <option>Tara</option>
+            <option>Đavolja varoš</option>
+            <option>Sićevačka klisura</option>
+            <option>Gulijanske planine</option>
+        </optgroup>
+
+        <option value="Drugo">Druga destinacija</option>
+    </select>
+</div>
+
+
+                    <div class="form-group">
+                        <label for="message">Vaša poruka</label>
+                        <textarea id="message" rows="4" placeholder="Napišite nam šta vas zanima..." required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary form-button">
+                        Pošalji upit <i class="fa-solid fa-paper-plane"></i>
+                    </button>
+
+                    <p id="formMessage" class="form-message" aria-live="polite"></p>
+                </form>
+
+            </div>
+        </div>
+
+
+<div class="location-section">
+
+    <div class="location-heading">
+        <span class="section-label">POSETITE NAS</span>
+        <h2>Gde možete da nas pronađete?</h2>
+        <p>Uvek smo tu za vas. Posetite nas na našoj adresi u Svrljigu.</p>
+    </div>
+
+    <div class="map-container">
+        <iframe
+            src="https://www.google.com/maps?q=Miodraga%20Sarajlije%2065,%20Svrljig,%20Srbija&output=embed"
+            allowfullscreen
+            loading="lazy"
+            title="Lokacija SSG Travel">
+        </iframe>
+    </div>
+
+    <div class="location-address">
+        <i class="fa-solid fa-location-dot"></i>
+        Miodraga Sarajlije 65, Svrljig
+    </div>
+
+</div>
+
+
+</div>
+
+    </section>
+
+
+  
+    <footer class="footer">
+        <div class="container footer-content">
+
+            <div class="footer-brand">
+                <a href="#home" class="logo">
+                    <i class="fa-solid fa-plane-departure"></i>
+                    <span>SSG <strong>TRAVEL</strong></span>
+                </a>
+                <p>Vaš pouzdan partner za putovanja i nezaboravne avanture.</p>
+            </div>
+
+            <div class="footer-links">
+                <h4>Brzi linkovi</h4>
+                <a href="#home">Početna</a>
+                <a href="#destinations">Destinacije</a>
+                <a href="#about">O nama</a>
+                <a href="#contact">Kontakt</a>
+            </div>
+
+            <div class="footer-links">
+                <h4>Informacije</h4>
+                <a href="#services">Naše usluge</a>
+                <a href="#destinations">Aranžmani</a>
+                <a href="#contact">Rezervacije</a>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; <span id="year"></span> SSG Travel. Sva prava zadržana.</p>
+                <p>Putovanja bez granica. <i class="fa-solid fa-heart"></i></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
